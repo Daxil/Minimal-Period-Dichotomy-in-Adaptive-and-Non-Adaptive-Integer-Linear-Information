@@ -4,7 +4,7 @@ Daniil Verbitskiy and Mikhail Novozhilov
 
 [Theorem](#theorem) · [Period doubling example](#period-doubling-example) · [Proof sketch](#proof-sketch) · [Reproduction](#reproduction)
 
-![The least static period divides the least adaptive period, which divides twice the least static period.](assets/period-dichotomy.svg)
+![The least static period divides the least adaptive period, which divides twice the least static period.](assets/period-dichotomy-en.png)
 
 ## Theorem
 
@@ -37,7 +37,7 @@ $$
 
 For every integer $k\ge 1$, the least periods are $p_s=k$ and $p_a=2k$. At radii $R=m\ell+k$ with $\ell\ge 0$, the static width is $2R$ and the adaptive width is $2m\ell$.
 
-![Deficits for k = 2 at radii 0 through 5. At R = 2, the static deficit is 0 and the adaptive deficit is 4. At R = 4, both are 0.](assets/sharpness-k2.svg)
+![Deficits for k = 2 at radii 0 through 5. At R = 2, the static deficit is 0 and the adaptive deficit is 4. At R = 4, both are 0.](assets/sharpness-k2-en.png)
 
 The plot shows six exact values for $k=2$ from the experiment results. The least periods for the whole family are established by [`Gap.doubling`](lean/formal_proofs/Audit.lean#L792).
 
