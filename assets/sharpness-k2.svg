@@ -1,10 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1000" height="454" viewBox="0 0 1000 454" role="img" aria-labelledby="title desc">
-  <title id="title">Дефициты при k = 2</title>
-  <desc id="desc">Для R от нуля до пяти статические дефициты равны 0, 2, 0, 2, 0, 2. Адаптивные равны 0, 2, 4, 2, 0, 2.</desc>
+  <title id="title">Deficits for k = 2</title>
+  <desc id="desc">For R from zero to five, the static deficits are 0, 2, 0, 2, 0, 2. The adaptive deficits are 0, 2, 4, 2, 0, 2.</desc>
   <rect x="1" y="1" width="998" height="452" rx="26" fill="#f3f6fd" stroke="#bbc9e2"/>
   <g font-family="system-ui, sans-serif">
-    <text x="65" y="56" fill="#172642" font-size="29" font-weight="650">Пример удвоения при k = 2</text>
-    <text x="65" y="100" fill="#44546f" font-size="18">Дефицит 2R − W(R)</text>
+    <text x="65" y="56" fill="#172642" font-size="29" font-weight="650">Period doubling for k = 2</text>
+    <text x="65" y="100" fill="#44546f" font-size="18">Deficit 2R − W(R)</text>
     <path d="M117 129H929 M117 184H929 M117 239H929 M117 294H929" fill="none" stroke="#cbd5e7"/>
     <path d="M117 129V349H929" fill="none" stroke="#6b7b98" stroke-width="1.5"/>
     <g fill="#44546f" font-size="18">
@@ -32,9 +32,9 @@
     </g>
     <g font-size="18">
       <path d="M147 418h42" stroke="#007464" stroke-width="3.5" stroke-dasharray="9 7"/>
-      <text x="201" y="424" fill="#172642">Статический дефицит · период 2</text>
+      <text x="201" y="424" fill="#172642">Static deficit · period 2</text>
       <path d="M533 418h42" stroke="#623f9f" stroke-width="4"/>
-      <text x="587" y="424" fill="#172642">Адаптивный дефицит · период 4</text>
+      <text x="587" y="424" fill="#172642">Adaptive deficit · period 4</text>
     </g>
   </g>
 </svg>

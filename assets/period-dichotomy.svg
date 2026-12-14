@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1000" height="286" viewBox="0 0 1000 286" role="img" aria-labelledby="title desc">
-  <title id="title">Дихотомия наименьших периодов</title>
-  <desc id="desc">Статический период делит адаптивный, а адаптивный делит удвоенный статический.</desc>
+  <title id="title">Least period dichotomy</title>
+  <desc id="desc">The least static period divides the least adaptive period, which divides twice the least static period.</desc>
   <defs>
     <linearGradient id="background" x2="1" y2="1">
       <stop stop-color="#14213c"/>
@@ -9,14 +9,14 @@
   </defs>
   <rect x="1" y="1" width="998" height="284" rx="26" fill="url(#background)" stroke="#4b5c82"/>
   <g font-family="system-ui, sans-serif" text-anchor="middle">
-    <text x="500" y="57" fill="#c6d3ec" font-size="21">Наименьшие периоды дефицитов</text>
+    <text x="500" y="57" fill="#c6d3ec" font-size="21">Least periods of the deficits</text>
     <rect x="50" y="84" width="260" height="122" rx="16" fill="#213a56" stroke="#77ddc2"/>
     <rect x="370" y="84" width="260" height="122" rx="16" fill="#322f59" stroke="#c7afff"/>
     <rect x="690" y="84" width="260" height="122" rx="16" fill="#213a56" stroke="#77ddc2"/>
     <g font-size="21" fill="#e6edf9">
-      <text x="180" y="124">Статический</text>
-      <text x="500" y="124">Адаптивный</text>
-      <text x="820" y="124">Двойной статический</text>
+      <text x="180" y="124">Static</text>
+      <text x="500" y="124">Adaptive</text>
+      <text x="820" y="124">Twice the static period</text>
     </g>
     <g font-family="Georgia, serif" font-style="italic" font-size="46">
       <text x="180" y="176" fill="#9cf2db">p<tspan baseline-shift="sub" font-size="25">s</tspan></text>
@@ -24,6 +24,6 @@
       <text x="820" y="176" fill="#9cf2db">2p<tspan baseline-shift="sub" font-size="25">s</tspan></text>
     </g>
     <path d="M340 119v52M660 119v52" stroke="#e6edf9" stroke-width="2.5" stroke-linecap="round"/>
-    <text x="500" y="253" fill="#c6d3ec" font-size="19">Каждый период в цепочке делит следующий</text>
+    <text x="500" y="253" fill="#c6d3ec" font-size="19">Each term in the chain divides the next</text>
   </g>
 </svg>

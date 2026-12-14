@@ -1,69 +1,67 @@
 # Minimal Period Dichotomy in Adaptive and Non-Adaptive Integer Linear Information
 
-**Дихотомия наименьших периодов в адаптивной и неадаптивной целочисленной линейной информации**
+Daniil Verbitskiy and Mikhail Novozhilov
 
-Даниил Вербицкий и Михаил Новожилов
+[Theorem](#theorem) · [Period doubling example](#period-doubling-example) · [Proof sketch](#proof-sketch) · [Reproduction](#reproduction)
 
-[Теорема](#теорема) · [Пример удвоения](#пример-удвоения) · [Идея доказательства](#идея-доказательства) · [Воспроизведение](#воспроизведение)
+![The least static period divides the least adaptive period, which divides twice the least static period.](assets/period-dichotomy.svg)
 
-![Статический период делит адаптивный, а адаптивный делит удвоенный статический.](assets/period-dichotomy.svg)
+## Theorem
 
-## Теорема
+An unknown vector belongs to the integer cube $X_R=[-R,R]^n\cap\mathbb{Z}^n$. The goal is to estimate an integer linear form $g(x)$ from exact answers to integer linear queries. Fix a finite, nonempty family of admissible ordered query lists.
 
-Пусть неизвестный вектор принадлежит целочисленному кубу $X_R=[-R,R]^n\cap\mathbb{Z}^n$. Требуется оценить линейную форму $g(x)$ по точным ответам на целочисленные линейные запросы. Заранее задано конечное непустое семейство допустимых упорядоченных списков запросов.
-
-| Режим | Как выбираются запросы | Оптимальная ширина |
+| Mode | How queries are chosen | Optimal width |
 | --- | --- | --- |
-| Статический | Весь список выбирается до первого ответа | $W_s(R)$ |
-| Детерминированный адаптивный | По предыдущим ответам алгоритм выбирает следующий запрос или останавливается. Каждый реализованный список должен быть допустим | $W_a(R)$ |
+| Static (non-adaptive) | The entire list is chosen before the first answer | $W_s(R)$ |
+| Deterministic adaptive | Each query or decision to stop depends on the preceding answers. Every realized list must be admissible | $W_a(R)$ |
 
-Ширина протокола — максимальный размах значений $g(x)$ среди входов с одинаковым протоколом ответов. Минимум по допустимым протоколам даёт оптимальную ширину. Она равна удвоенной минимаксной абсолютной ошибке при вещественной оценке $g(x)$.
+A protocol's width is the largest difference in $g(x)$ between two inputs with the same transcript. Minimizing this width over admissible protocols gives the optimal width, which equals twice the minimax absolute error for a real-valued estimate of $g(x)$.
 
-Обе ширины имеют общий линейный член $\lambda R$. Коэффициент $\lambda$ равен удвоенному минимуму по допустимым спискам $A$ от максимума $g(v)$ на $[-1,1]^n\cap\ker A$. Дефициты $D_i(R)=\lambda R-W_i(R)$ при достаточно больших $R$ периодичны. Для их **наименьших положительных периодов** справедливо
+Both widths share a linear term $\lambda R$. For each admissible list $A$, take the maximum of $g(v)$ over $[-1,1]^n\cap\ker A$. The slope $\lambda$ is twice the smallest of these maxima. The deficits $D_i(R)=\lambda R-W_i(R)$ are eventually periodic. Their **least positive eventual periods** satisfy
 
 $$
 p_s\mid p_a\mid 2p_s
 \qquad\Longleftrightarrow\qquad
-p_a=p_s\quad\text{или}\quad p_a=2p_s.
+p_a=p_s\quad\text{or}\quad p_a=2p_s.
 $$
 
-Таким образом, адаптивность может уменьшить ширину при данном радиусе и одновременно удвоить период её отклонения от линейного роста.
+Adaptivity can reduce the width at a given radius while doubling the period of its deviation from linear growth.
 
-## Пример удвоения
+## Period doubling example
 
-В трёхмерном кубе возьмём цель $g(x,y,z)=x$, положим $m=2k$ и разрешим все упорядоченные пары различных запросов из тройки
+In the three-dimensional integer cube, take $g(x,y,z)=x$, set $m=2k$, and allow every ordered pair of distinct queries from the following set.
 
 $$
 A=x+y,\qquad B=x+z,\qquad C=(m-1)x+2my+(m+1)z.
 $$
 
-Для каждого целого $k\ge 1$ получаются периоды $p_s=k$ и $p_a=2k$. На радиусах $R=m\ell+k$ статическая ширина равна $2R$, а адаптивная — $2m\ell$.
+For every integer $k\ge 1$, the least periods are $p_s=k$ and $p_a=2k$. At radii $R=m\ell+k$ with $\ell\ge 0$, the static width is $2R$ and the adaptive width is $2m\ell$.
 
-![График дефицитов при k=2 и радиусах от 0 до 5. При R=2 статический дефицит равен 0, а адаптивный равен 4. При R=4 оба равны 0.](assets/sharpness-k2.svg)
+![Deficits for k = 2 at radii 0 through 5. At R = 2, the static deficit is 0 and the adaptive deficit is 4. At R = 4, both are 0.](assets/sharpness-k2.svg)
 
-*Шесть точных значений для $k=2$ из таблицы экспериментов. Наименьшие периоды семейства устанавливает* [`Gap.doubling`](lean/formal_proofs/Audit.lean#L792).
+The plot shows six exact values for $k=2$ from the experiment results. The least periods for the whole family are established by [`Gap.doubling`](lean/formal_proofs/Audit.lean#L792).
 
-## Идея доказательства
+## Proof sketch
 
-1. **Общий период.** Для каждого допустимого списка выбираем рациональное направление в ядре его запросов с достаточным приростом цели. Общий знаменатель даёт целочисленный шаг $p$, которым можно раздвинуть неразличимую пару, сохранив её ответы. В каждом классе вычетов по $p$ дефициты стабилизируются, а на кратных $p$ они равны нулю.
-2. **Перенос периодов.** Сложение пар для фиксированного списка даёт $W_s(r+k)\ge W_s(r)+W_s(k)$. В дереве можно симметрично раздвинуть пару на разность двух входов из куба радиуса $k$, не изменив пройденный путь. Отсюда $W_a(r+2k)\ge W_a(r)+2W_s(k)$.
-3. **Делимость.** Из этих неравенств и общих нулей дефицитов следует, что каждый адаптивный период является статическим, а удвоение любого статического периода даёт адаптивный период. Наименьший положительный период делит любой период на хвосте.
+1. **Common period.** For each admissible list, choose a rational vector in its kernel with sufficient gain in the target value. Clearing denominators gives a common integer radius step $p$. At that step, the two inputs in an indistinguishable pair can be moved apart while preserving their transcript. The deficits stabilize on each residue class modulo $p$ and vanish at multiples of $p$.
+2. **Width inequalities.** Adding indistinguishable pairs for a fixed list gives $W_s(r+k)\ge W_s(r)+W_s(k)$. In an adaptive tree, move the two inputs of a pair in opposite directions by the difference of a pair from the radius-$k$ cube that agrees on the queries along their path. This preserves the path and gives $W_a(r+2k)\ge W_a(r)+2W_s(k)$.
+3. **Divisibility.** The inequalities and common zeros imply that every eventual adaptive period is also a static period, and twice any eventual static period is an adaptive period. The least positive eventual period divides every eventual period.
 
-## Воспроизведение
+## Reproduction
 
-| Материал | Где смотреть |
+| Material | Location |
 | --- | --- |
-| Формальная теорема для целочисленного куба | [`Cube.dichotomy`](lean/formal_proofs/Audit.lean#L1015) |
-| Точный пример с удвоением в отдельной модели двух запросов | [`Gap.doubling`](lean/formal_proofs/Audit.lean#L792) |
-| Доказательства периодов двух явных функций остатков | [`Residue.lean`](lean/formal_proofs/Residue.lean) |
-| Настройка Lean 4, сборка и проверка аксиом | [Инструкция](lean/README.md) · [Журналы](lean/results/) |
-| Конечные проверки на Python | [Инструкция](experiments/README.md) · [Результаты](experiments/results/period-checks.json) |
+| Formal theorem for the integer cube | [`Cube.dichotomy`](lean/formal_proofs/Audit.lean#L1015) |
+| Exact doubling example in a separate two-query model | [`Gap.doubling`](lean/formal_proofs/Audit.lean#L792) |
+| Least periods of two explicit residue functions | [`Residue.lean`](lean/formal_proofs/Residue.lean) |
+| Lean 4 setup, build, and axiom audit | [Instructions](lean/README.md) · [Logs](lean/results/) |
+| Finite checks in Python | [Instructions](experiments/README.md) · [Results](experiments/results/period-checks.json) |
 
-После установки зависимостей из корня репозитория можно запустить сборку Lean и тесты Python.
+After installing the dependencies, run the Lean build and Python tests from the repository root.
 
 ```bash
 (cd lean && lake build)
 (cd experiments && .venv/bin/python -m unittest discover -s tests -v)
 ```
 
-В журнале экспериментов зафиксированы 32 сопоставления динамического программирования, перебора совместимых пар и MILP, а также 64 проверки конечных неравенств. Эти вычисления проверяют конкретные экземпляры. Общее утверждение доказывается в Lean для кубической модели. Пример удвоения формализован отдельно для двух различных запросов.
+The experiment log records 32 comparisons across dynamic programming, enumeration of compatible pairs, and mixed-integer linear programming (MILP), as well as 64 finite-radius inequality checks. These computations verify specific instances. Lean proves the general result for the integer cube and formalizes the doubling example separately for two distinct queries.
