@@ -1,0 +1,59 @@
+ℹ [2132/2137] Built Residue (917ms)
+info: formal_proofs/Residue.lean:36:0: 'Residue.polygonLeast' depends on axioms: [propext, Quot.sound]
+info: formal_proofs/Residue.lean:37:0: 'Residue.networkLeast' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [2135/2137] Built Audit (5.8s)
+warning: formal_proofs/Audit.lean: imports `Mathlib.Algebra.BigOperators.Group.Finset.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: formal_proofs/Audit.lean: imports `Mathlib.Algebra.BigOperators.Ring.Finset` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: formal_proofs/Audit.lean: imports `Mathlib.Algebra.Order.BigOperators.Group.Finset` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: formal_proofs/Audit.lean: imports `Mathlib.Algebra.Order.BigOperators.Ring.Finset` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: formal_proofs/Audit.lean: imports `Mathlib.Algebra.Order.Field.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: formal_proofs/Audit.lean: imports `Mathlib.Algebra.Order.Field.Rat` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: formal_proofs/Audit.lean: imports `Mathlib.Algebra.Order.Ring.Abs` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: formal_proofs/Audit.lean: imports `Mathlib.Data.Finset.Max` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: formal_proofs/Audit.lean: imports `Mathlib.Data.Fintype.Pi` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: formal_proofs/Audit.lean: imports `Mathlib.Data.Fintype.Powerset` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: formal_proofs/Audit.lean: imports `Mathlib.Data.Int.Interval` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: formal_proofs/Audit.lean: imports `Mathlib.Order.Int.LeastGreatest` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: formal_proofs/Audit.lean: imports `Mathlib.Order.WellFoundedSet` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: formal_proofs/Audit.lean: imports `Mathlib.Tactic.FieldSimp` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: formal_proofs/Audit.lean: imports `Mathlib.Tactic.Linarith` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: formal_proofs/Audit.lean: imports `Mathlib.Tactic.NormNum` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: formal_proofs/Audit.lean: imports `Mathlib.Tactic.Positivity` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: formal_proofs/Audit.lean: imports `Mathlib.Tactic.Ring` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+info: formal_proofs/Audit.lean:80:0: 'Guard.dual' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: formal_proofs/Audit.lean:81:0: 'Guard.adaptive' depends on axioms: [propext]
+info: formal_proofs/Audit.lean:152:0: 'Guard.growth' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: formal_proofs/Audit.lean:153:0: 'Guard.periodic' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: formal_proofs/Audit.lean:175:0: 'Guard.screen' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: formal_proofs/Audit.lean:312:0: 'Cube.makeStep' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: formal_proofs/Audit.lean:473:0: 'Cube.common' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: formal_proofs/Audit.lean:551:0: 'Gap.separation' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: formal_proofs/Audit.lean:636:0: 'Gap.both' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: formal_proofs/Audit.lean:721:0: 'Gap.zeros' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: formal_proofs/Audit.lean:722:0: 'Gap.rise' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: formal_proofs/Audit.lean:809:0: 'Gap.doubling' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: formal_proofs/Audit.lean:810:0: 'Gap.both' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: formal_proofs/Audit.lean:811:0: 'Gap.attainedWidth' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: formal_proofs/Audit.lean:847:0: 'Onset.finiteBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: formal_proofs/Audit.lean:988:0: 'Cube.factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: formal_proofs/Audit.lean:1039:0: 'Cube.dichotomy' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [2136/2137] Ran Audit:irArts
+warning: formal_proofs/Audit.lean: imports `Mathlib.Algebra.BigOperators.Group.Finset.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: formal_proofs/Audit.lean: imports `Mathlib.Algebra.BigOperators.Ring.Finset` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: formal_proofs/Audit.lean: imports `Mathlib.Algebra.Order.BigOperators.Group.Finset` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: formal_proofs/Audit.lean: imports `Mathlib.Algebra.Order.BigOperators.Ring.Finset` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: formal_proofs/Audit.lean: imports `Mathlib.Algebra.Order.Field.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: formal_proofs/Audit.lean: imports `Mathlib.Algebra.Order.Field.Rat` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: formal_proofs/Audit.lean: imports `Mathlib.Algebra.Order.Ring.Abs` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: formal_proofs/Audit.lean: imports `Mathlib.Data.Finset.Max` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: formal_proofs/Audit.lean: imports `Mathlib.Data.Fintype.Pi` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: formal_proofs/Audit.lean: imports `Mathlib.Data.Fintype.Powerset` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: formal_proofs/Audit.lean: imports `Mathlib.Data.Int.Interval` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: formal_proofs/Audit.lean: imports `Mathlib.Order.Int.LeastGreatest` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: formal_proofs/Audit.lean: imports `Mathlib.Order.WellFoundedSet` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: formal_proofs/Audit.lean: imports `Mathlib.Tactic.FieldSimp` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: formal_proofs/Audit.lean: imports `Mathlib.Tactic.Linarith` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: formal_proofs/Audit.lean: imports `Mathlib.Tactic.NormNum` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: formal_proofs/Audit.lean: imports `Mathlib.Tactic.Positivity` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: formal_proofs/Audit.lean: imports `Mathlib.Tactic.Ring` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+Build completed successfully (2137 jobs).

@@ -1,0 +1,507 @@
+{
+  "sharpness": [
+    {
+      "k": 1,
+      "widths_from_radius_zero": [
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          6,
+          4
+        ]
+      ]
+    },
+    {
+      "k": 2,
+      "widths_from_radius_zero": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          8,
+          8
+        ],
+        [
+          8,
+          8
+        ]
+      ]
+    },
+    {
+      "k": 3,
+      "widths_from_radius_zero": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          6,
+          0
+        ],
+        [
+          6,
+          4
+        ],
+        [
+          6,
+          6
+        ],
+        [
+          12,
+          12
+        ],
+        [
+          12,
+          12
+        ]
+      ]
+    },
+    {
+      "k": 4,
+      "widths_from_radius_zero": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          8,
+          0
+        ],
+        [
+          8,
+          4
+        ],
+        [
+          8,
+          8
+        ],
+        [
+          8,
+          8
+        ],
+        [
+          16,
+          16
+        ],
+        [
+          16,
+          16
+        ]
+      ]
+    }
+  ],
+  "equal_period_widths_from_radius_zero": [
+    [
+      0,
+      0
+    ],
+    [
+      2,
+      1
+    ],
+    [
+      4,
+      4
+    ],
+    [
+      6,
+      6
+    ],
+    [
+      8,
+      8
+    ],
+    [
+      10,
+      10
+    ],
+    [
+      12,
+      12
+    ]
+  ],
+  "arbitrary_period_ratios": [
+    {
+      "t": 2,
+      "radius": 0,
+      "asymmetric": [
+        0,
+        0
+      ],
+      "relu": [
+        0,
+        0
+      ]
+    },
+    {
+      "t": 2,
+      "radius": 1,
+      "asymmetric": [
+        2,
+        0
+      ],
+      "relu": [
+        1,
+        0
+      ]
+    },
+    {
+      "t": 2,
+      "radius": 2,
+      "asymmetric": [
+        4,
+        4
+      ],
+      "relu": [
+        2,
+        2
+      ]
+    },
+    {
+      "t": 2,
+      "radius": 3,
+      "asymmetric": [
+        6,
+        4
+      ],
+      "relu": [
+        3,
+        2
+      ]
+    },
+    {
+      "t": 3,
+      "radius": 0,
+      "asymmetric": [
+        0,
+        0
+      ],
+      "relu": [
+        0,
+        0
+      ]
+    },
+    {
+      "t": 3,
+      "radius": 1,
+      "asymmetric": [
+        2,
+        0
+      ],
+      "relu": [
+        2,
+        0
+      ]
+    },
+    {
+      "t": 3,
+      "radius": 2,
+      "asymmetric": [
+        4,
+        2
+      ],
+      "relu": [
+        4,
+        3
+      ]
+    },
+    {
+      "t": 3,
+      "radius": 3,
+      "asymmetric": [
+        6,
+        6
+      ],
+      "relu": [
+        6,
+        6
+      ]
+    },
+    {
+      "t": 3,
+      "radius": 4,
+      "asymmetric": [
+        8,
+        6
+      ],
+      "relu": [
+        8,
+        6
+      ]
+    },
+    {
+      "t": 3,
+      "radius": 5,
+      "asymmetric": [
+        10,
+        8
+      ],
+      "relu": [
+        10,
+        9
+      ]
+    },
+    {
+      "t": 4,
+      "radius": 0,
+      "asymmetric": [
+        0,
+        0
+      ],
+      "relu": [
+        0,
+        0
+      ]
+    },
+    {
+      "t": 4,
+      "radius": 1,
+      "asymmetric": [
+        2,
+        0
+      ],
+      "relu": [
+        3,
+        0
+      ]
+    },
+    {
+      "t": 4,
+      "radius": 2,
+      "asymmetric": [
+        4,
+        2
+      ],
+      "relu": [
+        6,
+        4
+      ]
+    },
+    {
+      "t": 4,
+      "radius": 3,
+      "asymmetric": [
+        6,
+        4
+      ],
+      "relu": [
+        9,
+        8
+      ]
+    },
+    {
+      "t": 4,
+      "radius": 4,
+      "asymmetric": [
+        8,
+        8
+      ],
+      "relu": [
+        12,
+        12
+      ]
+    },
+    {
+      "t": 4,
+      "radius": 5,
+      "asymmetric": [
+        10,
+        8
+      ],
+      "relu": [
+        15,
+        12
+      ]
+    },
+    {
+      "t": 4,
+      "radius": 6,
+      "asymmetric": [
+        12,
+        10
+      ],
+      "relu": [
+        18,
+        16
+      ]
+    },
+    {
+      "t": 4,
+      "radius": 7,
+      "asymmetric": [
+        14,
+        12
+      ],
+      "relu": [
+        21,
+        20
+      ]
+    },
+    {
+      "t": 5,
+      "radius": 0,
+      "asymmetric": [
+        0,
+        0
+      ],
+      "relu": [
+        0,
+        0
+      ]
+    },
+    {
+      "t": 5,
+      "radius": 1,
+      "asymmetric": [
+        2,
+        0
+      ],
+      "relu": [
+        4,
+        0
+      ]
+    },
+    {
+      "t": 5,
+      "radius": 2,
+      "asymmetric": [
+        4,
+        2
+      ],
+      "relu": [
+        8,
+        5
+      ]
+    },
+    {
+      "t": 5,
+      "radius": 3,
+      "asymmetric": [
+        6,
+        4
+      ],
+      "relu": [
+        12,
+        10
+      ]
+    },
+    {
+      "t": 5,
+      "radius": 4,
+      "asymmetric": [
+        8,
+        6
+      ],
+      "relu": [
+        16,
+        15
+      ]
+    },
+    {
+      "t": 5,
+      "radius": 5,
+      "asymmetric": [
+        10,
+        10
+      ],
+      "relu": [
+        20,
+        20
+      ]
+    },
+    {
+      "t": 5,
+      "radius": 6,
+      "asymmetric": [
+        12,
+        10
+      ],
+      "relu": [
+        24,
+        20
+      ]
+    },
+    {
+      "t": 5,
+      "radius": 7,
+      "asymmetric": [
+        14,
+        12
+      ],
+      "relu": [
+        28,
+        25
+      ]
+    },
+    {
+      "t": 5,
+      "radius": 8,
+      "asymmetric": [
+        16,
+        14
+      ],
+      "relu": [
+        32,
+        30
+      ]
+    },
+    {
+      "t": 5,
+      "radius": 9,
+      "asymmetric": [
+        18,
+        16
+      ],
+      "relu": [
+        36,
+        35
+      ]
+    }
+  ],
+  "dp_pair_milp_cross_checks": 32,
+  "finite_inequalities": 64,
+  "seed": 20261214
+}

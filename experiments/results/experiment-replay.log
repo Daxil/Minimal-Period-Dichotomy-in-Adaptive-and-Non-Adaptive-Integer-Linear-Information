@@ -1,0 +1,18 @@
+Downloading scipy (19.2MiB)
+Downloading numpy (4.8MiB)
+ Downloaded numpy
+ Downloaded scipy
+Installed 4 packages in 55ms
+test_residue_block_minimality (test_period_checks.PeriodChecks.test_residue_block_minimality) ... ok
+test_terminal_pruning_with_repeats_and_zero_rows (test_period_checks.PeriodChecks.test_terminal_pruning_with_repeats_and_zero_rows) ... ok
+
+----------------------------------------------------------------------
+Ran 2 tests in 0.000s
+
+OK
+{
+  "dp_pair_milp_cross_checks": 32,
+  "finite_inequalities": 64,
+  "sharpness": 4,
+  "ratios": 28
+}

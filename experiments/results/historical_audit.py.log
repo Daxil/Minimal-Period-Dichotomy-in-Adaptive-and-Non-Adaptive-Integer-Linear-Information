@@ -1,0 +1,8 @@
+n 0 test cases 4
+n 1 test cases 12
+n 2 test cases 3024
+m 2 checked all R=0..m
+m 4 checked all R=0..m
+m 6 checked all R=0..m
+m 8 checked all R=0..m
+binary lift identity 177147

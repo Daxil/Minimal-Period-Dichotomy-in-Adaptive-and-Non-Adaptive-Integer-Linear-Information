@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="454" viewBox="0 0 1000 454" role="img" aria-labelledby="title desc">
+  <title id="title">Дефициты при k = 2</title>
+  <desc id="desc">Для R от нуля до пяти статические дефициты равны 0, 2, 0, 2, 0, 2. Адаптивные равны 0, 2, 4, 2, 0, 2.</desc>
+  <rect x="1" y="1" width="998" height="452" rx="26" fill="#f3f6fd" stroke="#bbc9e2"/>
+  <g font-family="system-ui, sans-serif">
+    <text x="65" y="56" fill="#172642" font-size="29" font-weight="650">Пример удвоения при k = 2</text>
+    <text x="65" y="100" fill="#44546f" font-size="18">Дефицит 2R − W(R)</text>
+    <path d="M117 129H929 M117 184H929 M117 239H929 M117 294H929" fill="none" stroke="#cbd5e7"/>
+    <path d="M117 129V349H929" fill="none" stroke="#6b7b98" stroke-width="1.5"/>
+    <g fill="#44546f" font-size="18">
+      <g text-anchor="end">
+        <text x="101" y="135">4</text><text x="101" y="190">3</text>
+        <text x="101" y="245">2</text><text x="101" y="300">1</text>
+        <text x="101" y="355">0</text>
+      </g>
+      <g text-anchor="middle">
+        <text x="148" y="380">0</text><text x="297" y="380">1</text>
+        <text x="446" y="380">2</text><text x="595" y="380">3</text>
+        <text x="744" y="380">4</text><text x="893" y="380">5</text>
+      </g>
+      <text x="916" y="380">R</text>
+    </g>
+    <polyline points="148,349 297,239 446,129 595,239 744,349 893,239" fill="none" stroke="#623f9f" stroke-width="4" stroke-linejoin="round"/>
+    <polyline points="148,349 297,239 446,349 595,239 744,349 893,239" fill="none" stroke="#007464" stroke-width="3.5" stroke-dasharray="9 7" stroke-linejoin="round"/>
+    <g fill="#623f9f">
+      <circle cx="148" cy="349" r="7"/><circle cx="297" cy="239" r="7"/><circle cx="446" cy="129" r="7"/>
+      <circle cx="595" cy="239" r="7"/><circle cx="744" cy="349" r="7"/><circle cx="893" cy="239" r="7"/>
+    </g>
+    <g fill="#f3f6fd" stroke="#007464" stroke-width="2">
+      <circle cx="148" cy="349" r="3.5"/><circle cx="297" cy="239" r="3.5"/><circle cx="446" cy="349" r="5"/>
+      <circle cx="595" cy="239" r="3.5"/><circle cx="744" cy="349" r="3.5"/><circle cx="893" cy="239" r="3.5"/>
+    </g>
+    <g font-size="18">
+      <path d="M147 418h42" stroke="#007464" stroke-width="3.5" stroke-dasharray="9 7"/>
+      <text x="201" y="424" fill="#172642">Статический дефицит · период 2</text>
+      <path d="M533 418h42" stroke="#623f9f" stroke-width="4"/>
+      <text x="587" y="424" fill="#172642">Адаптивный дефицит · период 4</text>
+    </g>
+  </g>
+</svg>

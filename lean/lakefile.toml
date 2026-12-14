@@ -1,0 +1,15 @@
+name = "publication_period"
+defaultTargets = ["Audit", "Residue"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4.git"
+rev = "v4.36.0"
+
+[[lean_lib]]
+name = "Audit"
+srcDir = "formal_proofs"
+
+[[lean_lib]]
+name = "Residue"
+srcDir = "formal_proofs"
